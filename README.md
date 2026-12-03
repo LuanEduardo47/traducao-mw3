@@ -2,12 +2,16 @@
 
 Tradução completa da **Campanha** e **Special Ops** com todas as DLCs para *Call of Duty: Modern Warfare 3 (2011)*.
 
+---
+
 ## Sobre
 
 - **Autor:** JasonBrody47 (Luan Eduardo)
 - **Arquitetura:** Compatível com 32 e 64 bits
 - **Versões:** Steam e Non-Steam
 - **Instalação:** Não substitui nenhum arquivo do jogo
+
+---
 
 | Menu Principal | Campanha | SpecOps | Cutscene | In-game |
 | :---: | :---: | :---: | :---: | :---: |
@@ -27,7 +31,7 @@ Tradução completa da **Campanha** e **Special Ops** com todas as DLCs para *Ca
 
 ## Observações Importantes
 
-- **Não substitui arquivos do jogo** — instalação limpa e reversível
+- **Não substitui nenhum arquivo do jogo** — instalação limpa e reversível
 - **Compatível com 32 e 64 bits**
 - **Funciona nas versões Steam e Non-Steam**
 
@@ -39,10 +43,25 @@ Tradução completa da **Campanha** e **Special Ops** com todas as DLCs para *Ca
 Abra o **Gerenciador de Tarefas** → aba **Detalhes** → procure por `iw5sp.exe` e verifique se é **32 bits** ou **64 bits**.
 
 ### 2. Copie os arquivos correspondentes
-- Vá na pasta **`64_bits`** (se 64 bits) ou **`32_bits`** (se 32 bits)
-- Copie **todo o conteúdo** para a **pasta raiz do jogo** (Nenhum arquivo será substituído)
+- [Baixe aqui](https://github.com/LuanEduardo47/traducao-mw3/releases/latest/download/traducao_mw3.zip) a versão mais recente do **`traducao_mw3.zip`**
+- Abra o zip e vá na pasta **`64_bits`** (se 64 bits) ou **`32_bits`** (se 32 bits)
+- Copie ou arraste **todo o conteúdo** para a **pasta raiz do jogo** (Nenhum arquivo será substituído)
+
+### 3. (Opcional) Instalar interface HD
+- [Baixe aqui](https://github.com/LuanEduardo47/traducao-mw3/releases/latest/download/interface_hd.zip) a versão mais recente do **`interface_hd.zip`**
+- Abra o zip e vá na pasta **`interface_hd`**
+- Copie ou arraste **todo o contéudo** para a **pasta raiz do jogo** (Nenhum arquivo será substituído)
 
 ---
+
+## Interface HD (Opcional)
+
+Esta tradução acompanha uma interface com fontes e ícones em HD opcional para 1080p+.
+Como o jogo foi projetado para 720p, a fonte e ícones ficam horríveis em telas 1080p+.
+Para a qualidade correta, deixe a opção QUALIDADE DA IMAGEM em VÍDEO AVANÇADO como "Nativo".
+Upscale feito com a ferramenta [Texture Upscaler](https://github.com/unamed666/TextureUpscaler).
+ Todas as texturas foram revisadas manualmente e várias tiveram de ser refeitas do zero a mão.
+
 
 ## Compatibilidade com ReShade
 
@@ -60,7 +79,7 @@ ProxyLibrary=d3d9_traducao.dll  ; ou o nome que você escolheu
 ---
 
 ## Estrutura de Pastas
-
+- traducao_mw3.zip
 ```
 ├── 32_bits/                    # Arquivos para versão 32 bits
 │   ├── zone/
@@ -80,4 +99,11 @@ ProxyLibrary=d3d9_traducao.dll  ; ou o nome que você escolheu
         ├── d3d9.dll            # Proxy hook (64 bits)
         └── zone_loader.ini     # Permite ativar log
 
+```
+- interface_hd.zip
+```
+|- interface_hd
+       |- main
+           | - iw_99.iwd (ícones e hud em HD)
+           | - localized_english_iw99.iwd (fonte em HD)
 ```
