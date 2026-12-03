@@ -25,15 +25,7 @@ COMO INSTALAR
 1. Verifique se você possui a versão 64 bits ou 32 bits do iw5sp.exe
    Na aba Detalhes do Gerenciador de Tarefas é possível identificar;
 2. Sabendo a versão, copie ou arraste todo o conteúdo de dentro da pasta "64_bits" ou "32_bits"
-   para a pasta raiz do jogo, nenhum arquivo será substituído;
-3. (Opcional) Copie ou arraste o conteúdo dentro da pasta "interface_hd" para a pasta raiz do jogo,
-   assim terá as fontes e ícones no jogo em alta resolução.
-
-INTERFACE HD
---------------------------------------------------------------------------------
-Esta tradução acompanha uma interface com fontes e ícones em HD para 1080p+.
-Como o jogo foi projetado para 720p, a fonte e ícones ficam horríveis em telas 1080p+.
-Para a qualidade correta, deixe a opção QUALIDADE DA IMAGEM em VÍDEO AVANÇADO como "Nativo".
+   para a pasta raiz do jogo, nenhum arquivo será substituído.
 
 PARA QUEM USA RESHADE
 --------------------------------------------------------------------------------
@@ -51,16 +43,11 @@ Feito isso o ReShade irá funcionar normalmente junto com a tradução.
 ESTRUTURA DAS PASTAS
 --------------------------------------------------------------------------------
 |- 32_bits/64_bits
-|      |- zone
-|          |- english
-|          |     |- english_*.ff (jogo base, nativo)
-|          |     |- patch_*.ff   (dlc's, nativo)
-|          |     |- mod_*.ff     (jogo base, hook)
-|          |
-|          |- d3d9.dll (proxy hook, 64/32 bits)
-|          |- zone_loader.ini (permite ativar o log)
-|
-|- interface_hd
-       |- main
-           | - iw_99.iwd (ícones e hud em HD)
-           | - localized_english_iw99.iwd (fonte em HD)
+       |- zone
+           |- english
+           |     |- english_*.ff (jogo base, nativo)
+           |     |- patch_*.ff   (dlc's, nativo)
+           |     |- mod_*.ff     (jogo base, hook)
+           |
+           |- d3d9.dll (proxy hook, 64/32 bits)
+           |- zone_loader.ini (permite ativar o log)

@@ -1,0 +1,28 @@
+=========================================================
+    INTERFACE HD CALL OF DUTY: MODERN WARFARE 3 2011
+
+     Upscale feito com a ferramenta Texture Upscaler
+      https://github.com/unamed666/TextureUpscaler
+
+ Todas as texturas foram revisadas manualmente e várias 
+         tiveram de ser refeitas do zero a mão.
+            Por JasonBrody47 (Luan Eduardo)
+=========================================================
+
+INTERFACE HD
+--------------------------------------------------------------------------------
+Esta tradução acompanha uma interface com fontes e ícones em HD para 1080p+.
+Como o jogo foi projetado para 720p, a fonte e ícones ficam horríveis em telas 1080p+.
+Para a qualidade correta, deixe a opção QUALIDADE DA IMAGEM em VÍDEO AVANÇADO como "Nativo".
+
+COMO INSTALAR
+--------------------------------------------------------------------------------
+1. Copie ou arraste o conteúdo dentro da pasta "interface_hd" para a pasta raiz do jogo,
+   assim terá as fontes e ícones no jogo em alta resolução.
+
+ESTRUTURA DAS PASTAS
+--------------------------------------------------------------------------------
+|- interface_hd
+       |- main
+           | - iw_99.iwd (ícones e hud em HD)
+           | - localized_english_iw99.iwd (fonte em HD)
