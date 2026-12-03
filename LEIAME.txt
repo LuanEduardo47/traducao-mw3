@@ -1,0 +1,66 @@
+=========================================================
+      TRADUÇÃO CALL OF DUTY: MODERN WARFARE 3 2011
+       Campanha e Special Ops com todas as DLC's
+
+ DLL e tradução criados por JasonBrody47 (Luan Eduardo)
+=========================================================
+
+BUILDS TESTADAS E VALIDADAS
+--------------------------------------------------------------------------------
+Steam 64 bits Build ID 24615914:
+    - (SHA256) A97D2BBC7E495E4CF1A3B7E9A021E25B2C7B461D63F2B88D3CFE8782E8DC1023
+Steam 32 bits Build ID 714198:
+    - (SHA256) EA284F38619FD9B94C5ED5B9184E5C76175E4F56708B04021603F7EDB00E9A85
+MULTI6-PLAZA ISO 32 bits v1.9.461:
+    - (SHA256) A97D2BBC7E495E4CF1A3B7E9A021E25B2C7B461D63F2B88D3CFE8782E8DC1023
+
+OBSERVAÇÕES
+--------------------------------------------------------------------------------
+- Esta tradução NÃO substitui nenhum arquivo do jogo;
+- Compatível com ambas arquiteturas, 32 e 64 bits;
+- Compatível com a versão Steam e Non-Steam;
+
+COMO INSTALAR
+--------------------------------------------------------------------------------
+1. Verifique se você possui a versão 64 bits ou 32 bits do iw5sp.exe
+   Na aba Detalhes do Gerenciador de Tarefas é possível identificar;
+2. Sabendo a versão, copie ou arraste todo o conteúdo de dentro da pasta "64_bits" ou "32_bits"
+   para a pasta raiz do jogo, nenhum arquivo será substituído;
+3. (Opcional) Copie ou arraste o conteúdo dentro da pasta "interface_hd" para a pasta raiz do jogo,
+   assim terá as fontes e ícones no jogo em alta resolução.
+
+INTERFACE HD
+--------------------------------------------------------------------------------
+Esta tradução acompanha uma interface com fontes e ícones em HD para 1080p+.
+Como o jogo foi projetado para 720p, a fonte e ícones ficam horríveis em telas 1080p+.
+Para a qualidade correta, deixe a opção QUALIDADE DA IMAGEM em VÍDEO AVANÇADO como "Nativo".
+
+PARA QUEM USA RESHADE
+--------------------------------------------------------------------------------
+Tanto esta tradução quando o ReShade usam a mesma DLL como proxy, a d3d9.dll,
+porém é possível usar os dois em conjunto:
+
+1. Renomeie a d3d9.dll desta tradução para outro nome, como: d3d9_traducao.dll;
+2. Instale o ReShade no seu jogo;
+3. Abra o ReShade.ini na pasta do jogo e na sessão [PROXY] deixe assim:
+   EnableProxyLibrary=1
+   ProxyLibrary=d3d9_traducao.dll (ou o nome que você colocou na dll)
+
+Feito isso o ReShade irá funcionar normalmente junto com a tradução.
+
+ESTRUTURA DAS PASTAS
+--------------------------------------------------------------------------------
+|- 32_bits/64_bits
+|      |- zone
+|          |- english
+|          |     |- english_*.ff (jogo base, nativo)
+|          |     |- patch_*.ff   (dlc's, nativo)
+|          |     |- mod_*.ff     (jogo base, hook)
+|          |
+|          |- d3d9.dll (proxy hook, 64/32 bits)
+|          |- zone_loader.ini (permite ativar o log)
+|
+|- interface_hd
+       |- main
+           | - iw_99.iwd (ícones e hud em HD)
+           | - localized_english_iw99.iwd (fonte em HD)

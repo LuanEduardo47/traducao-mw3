@@ -1,0 +1,11 @@
+*cpp
+*.py
+termos-traducao.txt
+.vscode
+csv_out
+images_dev
+interface_hd
+oat_legacy
+*.def
+*.xlsx
+*.zip
